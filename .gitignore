@@ -1,0 +1,37 @@
+# ---- Never publish volunteer data (L1 PII) ----
+*.csv
+*.xlsx
+*.xls
+Kickoff*export*
+*volunteer*export*
+exports/
+data/
+
+# ---- Internal planning / personal notes (remove a line if you want it public) ----
+PLAN.md
+NOTES.md
+*.local.md
+
+# ---- Duplicate / large source artwork (the site uses logo.png and the copy embedded in index.html) ----
+FIRST Long Island Logo.png
+
+# ---- Tooling, scratch and OS files ----
+.claude/
+*.tmp
+*.tmp.js
+chk.js
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+.vscode/
+.idea/
+
+# ---- Secrets, in case any ever get added ----
+.env
+.env.*
+*.pem
+*.key
+*secret*
+.clasprc.json
