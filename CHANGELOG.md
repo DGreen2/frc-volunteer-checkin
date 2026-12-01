@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.4.1 (2026-11-30)
+- Added a favicon (the same 16x16 icon firstinspires.org uses) for the browser tab. New files in `docs/`: `favicon.ico`, `favicon.png`. Offline cache version bumped.
+
 ## Repo layout (2026-11-28)
 - Website files (`index.html`, `sw.js`, `logo.png`, `CNAME`) moved into `docs/` so GitHub Pages can publish that folder. `run-local.bat` serves `docs/`. Added `README.md` and `.gitignore`. No app change.
 
